@@ -90,7 +90,7 @@ Yes. Drag the handle (≡) on any block in the editor to reorder.
 Tap the share icon on any workout card or preview. Send the **link** with any app, or let a friend scan the **QR code** with their camera. Online, a short anonymous link is generated; fully offline, the entire workout is encoded inside the link itself. The recipient sees a preview and imports a copy into their library.
 
 ### Why do pre-built workouts have two names?
-Each pre-built workout has a classic name (*Classic Tabata*) and a catchy one (*Phoenix Protocol*). Cards show the catchy title by default — turn it off in Settings → Fun workout names (or from the last onboarding page) if you prefer plain titles.
+Each pre-built workout has a classic name (*Classic Tabata*) and a catchy one (*Phoenix Protocol*). Cards show the catchy title by default — turn it off in Settings → Fun workout names (or from the third onboarding page) if you prefer plain titles.
 
 ### Why did some interval names change when I switched languages?
 Default block names (Warm-up, Rest, "Activity 1", sport names) are auto-generated and follow your current app language. Names you typed yourself never change.

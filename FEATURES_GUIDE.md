@@ -156,7 +156,7 @@ Pre-built workouts ship with two names: a classic one (*Classic Tabata*) and a c
 
 - With **fun names on** (default), cards lead with the catchy title; the classic name plus an info line (`Family · estimated duration`, or the planned distance for running workouts) sit underneath.
 - With **fun names off**, cards show the classic name with the same info line.
-- Toggle it on the last onboarding page — with a live preview on real cards — or in Settings.
+- Toggle it on the third onboarding page — with a live preview on real cards — or in Settings.
 - **Duplicating** a pre-built workout keeps its catchy title and difficulty.
 - Card durations are estimates: warm-up and cool-down count once, core blocks are multiplied by the number of rounds.
 

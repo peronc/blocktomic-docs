@@ -20,9 +20,10 @@ i tuoi workout, le sessioni e il profilo sono salvati solo sul tuo dispositivo.
 
    - **Benvenuto** — una breve introduzione all'app, più un selettore di colore accent (cinque tonalità mostrate qui; tutte e nove sono disponibili più avanti nelle Impostazioni).
    - **Preferenze** — scegli la famiglia di attività preferita, le unità di distanza/peso e decidi se attivare le **notifiche di retention** (promemoria delicati per allenarti — attive di default).
-   - **Suggerimenti** — scegli lo **stile dei nomi** (*Spiritosi* o *Normali*) con anteprima dal vivo su card reali e, se vuoi, avvia subito un allenamento.
+   - **Suggerimenti** — scegli lo **stile dei nomi** (*Spiritosi* o *Normali*) con anteprima dal vivo su card reali; le card sono solo un'anteprima, l'allenamento si sceglie dalla Home o dalla libreria.
+   - **Privacy e dati** — decidi se condividere dati di utilizzo anonimi (attivo di default) e le registrazioni delle sessioni (opzionali, off di default), con il link all'informativa completa. Il pulsante **Comincia** chiude l'onboarding.
 
-   Tocca **Salta** per andare dritto alla schermata **Home**.
+   Tocca **Salta** per andare dritto alla schermata **Home**; in quel caso l'avviso privacy compare subito dopo.
 
 <p align="center">
   <img src="screenshots/guide/onboarding_welcome.jpeg" alt="Onboarding – pagina di benvenuto" width="260"/>

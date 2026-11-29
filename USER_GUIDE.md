@@ -20,9 +20,10 @@ workouts, sessions and profile are stored locally on your device.
 
    - **Welcome** — a quick intro to the app, plus an accent color picker (five shades shown here; all nine are available later in Settings).
    - **Preferences** — pick your preferred activity family, distance/weight units, and decide whether to enable **retention notifications** (gentle reminders to train — on by default).
-   - **Suggestions** — choose your **name style** (*Catchy* or *Classic*) with a live preview on real workout cards, and start one right away if you like.
+   - **Suggestions** — choose your **name style** (*Catchy* or *Classic*) with a live preview on real workout cards; the cards are a preview only, you pick a workout from Home or the library.
+   - **Privacy and data** — decide whether to share anonymous usage data (on by default) and session recordings (optional, off by default), with a link to the full policy. The **Start** button finishes onboarding.
 
-   Tap **Skip** to go straight to the **Home** screen.
+   Tap **Skip** to go straight to the **Home** screen; in that case the privacy notice appears right after.
 
 <p align="center">
   <img src="screenshots/guide/onboarding_welcome.jpeg" alt="Onboarding – Welcome page" width="260"/>
