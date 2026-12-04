@@ -26,9 +26,9 @@ i tuoi workout, le sessioni e il profilo sono salvati solo sul tuo dispositivo.
    Tocca **Salta** per andare dritto alla schermata **Home**; in quel caso l'avviso privacy compare subito dopo.
 
 <p align="center">
-  <img src="screenshots/guide/onboarding_welcome.jpeg" alt="Onboarding – pagina di benvenuto" width="260"/>
-  <img src="screenshots/guide/onboarding_preferences.jpeg" alt="Onboarding – preferenze (unità e colori accent)" width="260"/>
-  <img src="screenshots/guide/onboarding_suggestions.jpeg" alt="Onboarding – suggerimenti con selettore stile nomi" width="260"/>
+  <img src="screenshots/guide/it/onboarding_welcome.jpeg" alt="Onboarding – pagina di benvenuto" width="260"/>
+  <img src="screenshots/guide/it/onboarding_preferences.jpeg" alt="Onboarding – preferenze (unità e colori accent)" width="260"/>
+  <img src="screenshots/guide/it/onboarding_suggestions.jpeg" alt="Onboarding – suggerimenti con selettore stile nomi" width="260"/>
 </p>
 
 2. Nella schermata **Home** trovi tre azioni: **Allenati ora** (avvia l'ultimo/consigliato), **Continua l'ultima** (ripete l'ultimo workout completato), **Consigliato oggi** (suggerimento deterministico basato sulla tua attività preferita).
@@ -52,7 +52,7 @@ La schermata **Home** è il tuo nuovo punto d'ingresso. Mostra:
 Le tue selezioni di obiettivo e focus servono a consigliare i workout e a pre-filtrare la libreria.
 
 <p align="center">
-  <img src="screenshots/guide/home_screen.jpg" alt="Home con obiettivi, focus e azioni rapide" width="260"/>
+  <img src="screenshots/guide/it/home_screen.jpg" alt="Home con obiettivi, focus e azioni rapide" width="260"/>
 </p>
 
 Icone nella barra superiore:
@@ -92,7 +92,7 @@ Il pannello **filtri** ti permette di restringere l'elenco per:
 Un contatore nell'intestazione dei filtri mostra quanti workout corrispondono. I workout personalizzati sono ordinati per frequenza d'uso (i più usati per primi).
 
 <p align="center">
-  <img src="screenshots/guide/library_filters.png" alt="Libreria con tab Recent/Workouts e pannello filtri" width="260"/>
+  <img src="screenshots/guide/it/library_filters.png" alt="Libreria con tab Recent/Workouts e pannello filtri" width="260"/>
 </p>
 
 **Avvio di un allenamento**: tocca la card. Dalla schermata di anteprima di un workout puoi anche toccare il **pulsante play** per avviarlo subito. La fiammella 🔥 su una card indica che hai usato quel workout almeno 3 volte.
@@ -104,7 +104,7 @@ Un contatore nell'intestazione dei filtri mostra quanti workout corrispondono. I
 > 💡 **I nomi generati automaticamente seguono la lingua**: se cambi la lingua dell'app, i nomi di default dei blocchi (Riscaldamento, Riposo, "Attività N", nomi sport) si traducono. I nomi che hai scritto tu non cambiano mai.
 
 <p align="center">
-  <img src="screenshots/guide/workout_card_anatomy.png" alt="Card della libreria con titolo spiritoso e riga info" width="260"/>
+  <img src="screenshots/guide/it/workout_card_anatomy.png" alt="Card della libreria con titolo spiritoso e riga info" width="260"/>
 </p>
 
 **Difficoltà**: ogni card predefinita mostra una chip di difficoltà — *Facile*, *Intermedio*, *Difficile* o *Bestia* (i workout personalizzati non hanno un livello di difficoltà).
@@ -193,7 +193,7 @@ Chi apre il link (o inquadra il QR) vede un'anteprima → **"Add to my library"*
 > Nota privacy: un workout condiviso contiene solo la sua struttura (blocchi, tempi, distanze). Condividendo online, quella struttura viene salvata in forma anonima su Google Cloud Firestore perché il link corto continui a funzionare; non viene allegato nulla d'altro. Vedi [PRIVACY_POLICY.html](PRIVACY_POLICY.html).
 
 <p align="center">
-  <img src="screenshots/guide/share_qr_sheet.png" alt="Pannello di condivisione con QR" width="260"/>
+  <img src="screenshots/guide/it/share_qr_sheet.png" alt="Pannello di condivisione con QR" width="260"/>
 </p>
 
 ## 9. Profilo, progressi e badge
@@ -208,7 +208,7 @@ Chi apre il link (o inquadra il QR) vede un'anteprima → **"Add to my library"*
   - **Heatmap** — calendario della tua attività; tocca un giorno per vedere le sessioni di quel giorno.
 
 <p align="center">
-  <img src="screenshots/guide/progress_muscles.png" alt="Progress con serie, badge e distribuzione muscoli" width="260"/>
+  <img src="screenshots/guide/it/progress_muscles.png" alt="Progress con serie, badge e distribuzione muscoli" width="260"/>
 </p>
 
 ### Trend
@@ -220,7 +220,7 @@ La schermata **Trend** mostra come evolve ogni workout nel tempo:
 - Sotto il grafico, ogni card workout mostra il risultato **medio** e **migliore** con l'ultimo andamento: ↑ in miglioramento, ↓ in peggioramento, → stabile.
 
 <p align="center">
-  <img src="screenshots/guide/trend_charts.png" alt="Schermata Trend con selettore metrica e linee per workout" width="260"/>
+  <img src="screenshots/guide/it/trend_charts.png" alt="Schermata Trend con selettore metrica e linee per workout" width="260"/>
 </p>
 
 ### Cronologia
@@ -234,7 +234,7 @@ Le sessioni si sfogliano in una finestra settimanale spostabile avanti e indietr
 - Pulsante elimina per rimuovere la sessione
 
 <p align="center">
-  <img src="screenshots/guide/history_week.png" alt="Cronologia settimanale" width="260"/>
+  <img src="screenshots/guide/it/history_week.png" alt="Cronologia settimanale" width="260"/>
 </p>
 
 ### Heatmap
@@ -268,11 +268,11 @@ Il badge appare anche nella tua collezione. Un leggero promemoria settimanale vi
 | **Informazioni** | Pagine Informazioni, Legale e Contattaci |
 
 <p align="center">
-  <img src="screenshots/guide/settings_appearance.png" alt="Impostazioni – sezione aspetto con accent, stili e nomi divertenti" width="260"/>
+  <img src="screenshots/guide/it/settings_appearance.png" alt="Impostazioni – sezione aspetto con accent, stili e nomi divertenti" width="260"/>
 </p>
 
 <p align="center">
-  <img src="screenshots/guide/language_settings.png" alt="Impostazioni – lingua, accent, stili, nomi divertenti" width="260"/>
+  <img src="screenshots/guide/it/language_settings.png" alt="Impostazioni – lingua, accent, stili, nomi divertenti" width="260"/>
 </p>
 
 In cima alle Impostazioni trovi anche il pulsante **Invita un amico** (invia un link per provare l'app con qualsiasi app) e la **card del profilo** (foto, nome, peso e altezza — tocca per modificare, inclusa la data di nascita). In fondo: le pagine **Informazioni**, **Legale** e **Contattaci** e la versione dell'app.
