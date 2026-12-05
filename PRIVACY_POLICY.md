@@ -6,7 +6,7 @@ title: Privacy Policy
 
 # Privacy Policy for Blocktomic
 
-**Last updated: November 28, 2026**
+**Last updated: December 5, 2026**
 
 This privacy policy explains how the Blocktomic app ("the App") handles your data.
 
@@ -77,7 +77,7 @@ When you share a workout while online, the App publishes its structure to Google
 
 ## 6. Advertising
 
-The App may display rewarded video advertisements provided by Google AdMob. Watching an ad is **always opt-in**: it happens only when you explicitly tap the corresponding button in the App (Support section), in exchange for the Supporter badge. Advertisements are served by Google and are subject to Google's privacy policies.
+The App does **not** display advertising and does **not** use advertising identifiers. Earlier versions could show opt-in rewarded ads through Google AdMob; advertising, donations and the Supporter program were removed in version 1.3.1.
 
 ## 7. Permissions
 
@@ -90,9 +90,7 @@ The App may request the following permissions, used only for the stated purpose:
 ## 8. Third-party services
 
 - **PostHog** (PostHog Inc.) — product analytics (opt-out) and optional session replay. EU Cloud. Privacy policy: <https://posthog.com/privacy>.
-- **Firebase** (Google LLC) — Analytics (opt-out) for advertising measurement, Crashlytics (always on) and Cloud Firestore. Privacy policy: <https://policies.google.com/privacy>.
-- **Google AdMob** (Google LLC) — rewarded advertisements. Privacy policy: <https://policies.google.com/privacy>.
-- **PayPal** — donations (Supporter feature). Privacy policy: <https://www.paypal.com/privacy>.
+- **Firebase** (Google LLC) — Analytics (opt-out), Crashlytics (always on) and Cloud Firestore. Privacy policy: <https://policies.google.com/privacy>.
 
 We do not sell your personal data.
 
@@ -120,7 +118,7 @@ To exercise these rights, contact us at **blocktomic@gmail.com**. Because the Ap
 
 ## 11. International transfers
 
-PostHog data is stored in the EU Cloud. Firebase/Google may process data outside your country, including in the United States, under appropriate safeguards such as Standard Contractual Clauses or the EU-US Data Privacy Framework. AdMob and PayPal process data according to their own policies.
+PostHog data is stored in the EU Cloud. Firebase/Google may process data outside your country, including in the United States, under appropriate safeguards such as Standard Contractual Clauses or the EU-US Data Privacy Framework. Firebase/Google processes data according to its own policy.
 
 ## 12. Changes to this policy
 

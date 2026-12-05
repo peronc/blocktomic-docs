@@ -63,7 +63,7 @@ Every completed and interrupted session is saved in **History**. Tap any session
 
 ## Badges (Gamification)
 
-Blocktomic's badge system rewards consistency, volume, and exploration. There are 14 badges across 5 families.
+Blocktomic's badge system rewards consistency, volume, and exploration. There are 13 badges across 5 families.
 
 ### Badge Families
 
@@ -104,7 +104,6 @@ Blocktomic's badge system rewards consistency, volume, and exploration. There ar
 | Badge | Requirement | Tier |
 |---|---|---|
 | **Welcome Back!** | Return after more than 30 days away | Gold |
-| **Supporter** | Watch a rewarded ad or make a donation | Silver |
 
 ### Unlocking Badges
 
@@ -191,47 +190,25 @@ All workout data converts automatically when you switch units.
 
 ---
 
-## Supporter System
+## Roadmap & Invite
 
-Blocktomic is free and has no mandatory ads or subscriptions. The **Supporter** system is a voluntary way to support development.
+Blocktomic is free: no ads, no subscriptions and no donations.
 
-### How to Become a Supporter
+### Roadmap
+- Open **Settings → Roadmap** to see what shipped recently, what is planned and what is being explored.
+- Shipped items can be duplicated into "Recently shipped" for a quick update.
+- The roadmap is bundled in the app and works offline.
 
-**Method 1: Watch a Rewarded Ad**
-1. Go to **Support** tab.
-2. Tap **Watch an Ad**.
-3. Watch a 15–30 second video.
-4. Supporter badge activates for **15 days** or **30 workouts** (whichever comes first).
-
-**Method 2: PayPal Donation**
-1. Go to **Support** tab.
-2. Tap **Donate via PayPal**.
-3. You are redirected to PayPal.Me in your browser.
-4. Complete the donation.
-5. Return to the app and confirm.
-6. Supporter badge activates for **30 days**.
-
-### Supporter Badge
-
-- Displayed in the Progress tab and profile area.
-- **Always visible**: even when expired, it shows you've supported the app.
-- When expired, the badge dims to indicate it's inactive.
-- Renew anytime by watching another ad or donating again.
-
-### Weekly Reminder
-
-If your Supporter badge is expired:
-- A weekly notification appears every Monday at 10:00 AM.
-- Tapping the notification opens the Support tab.
-- You can turn off reminder notifications in device settings.
+### Invite a friend
+- Tap the invite icon on Home or the card in Settings to share a download link with any app.
 
 ### Voice Coach (optional, opt-in)
 
 > Enable it in **Settings → Notifications → Voice Coach** (off by default). During a workout the **coach avatar sits in the top-right**: tap it to pick one of three personas (wry Companion, energetic Coach, firm Sergeant), adjust frequency, preview the voice, or **turn the coach off immediately** with the switch (“Undo” if you tap by mistake). It announces the activity (“Running.”) or the numbered set (“First set: burpees.”), warm-up and cool-down, rest, the last 30/10 seconds and distance thresholds. The audio pack is pre-generated and works **offline**, with no on-device TTS engine. When audio is muted the phrase appears in a **bubble**; at the end of the workout the **coach's face** replaces the trophy while the final line plays. If the voice is off or a clip is unavailable you still get the beeps.
 
-### Hands-free Rate (Supporter) — 🚧 Coming soon
+### Hands-free Rate — 🚧 Coming soon
 
-> **Not in the current release.** When your **Supporter badge is active** (rewarded ad → 15 days / 30 workouts, donation → 30 days, see above), you'll be able to rate without touching the screen: say **“easy” / “normal” / “hard” / “not done”** (and the 10-language equivalents `facile/normale/duro` …) and the app confirms with a short voice cue (“Easy, logged!”). Without Supporter the manual **Rate** button is always available; tapping the mic icon shows an upsell to the Supporter tab. The mic will be active **only during a workout** and never leaves the device.
+> **Not in the current release.** You'll be able to rate without touching the screen: say **“easy” / “normal” / “hard” / “not done”** (and the 12-language equivalents `facile/normale/duro` …) and the app confirms with a short voice cue (“Easy, logged!”). The manual **Rate** button will always remain available. The mic will be active **only during a workout** and never leaves the device.
 
 <p align="center">
   <img src="screenshots/placeholder/voice_coach.png" alt="Placeholder – Voice Coach (screenshot da acquisire)" width="260"/>
@@ -307,7 +284,7 @@ No personal data (name, email, location history) is included in analytics.
 | Permission | When Needed | Why |
 |---|---|---|
 | **Location** | Only during a GPS workout | Track distance per interval |
-| **Notifications** | For weekly Supporter reminder | Remind to support the app |
+| **Notifications** | For inactivity reminders | Gentle reminder to train |
 
 ---
 

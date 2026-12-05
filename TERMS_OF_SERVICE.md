@@ -46,9 +46,9 @@ The App may use your device's GPS during workouts to track distance. GPS is used
 
 The App may send anonymous statistics to Firebase Analytics and Firebase Crashlytics **only if you give your explicit consent** (Settings → Privacy). This data (usage events, crash reports and anonymous feature votes) is used exclusively to improve the App and contains no personal or identifiable information. You can withdraw your consent at any time.
 
-## 7. Advertising and Supporter Feature
+## 7. Advertising
 
-The App may display rewarded video advertisements (via Google AdMob). The "Supporter" feature lets you watch a short ad to keep the supporter badge active for a limited period. Advertisements are provided by third parties and are subject to their own terms and privacy policies.
+The App does not display advertising, does not use advertising identifiers and does not ask for donations. Advertising, donations and the Supporter program were removed in version 1.3.1.
 
 ## 8. Acceptable Use
 

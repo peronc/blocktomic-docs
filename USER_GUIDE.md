@@ -58,7 +58,7 @@ Your goal and focus selections are used to recommend workouts and to pre-filter 
 Top bar icons:
 - **Avatar** → opens Profile.
 - **Streak chip** (when active) → shows your current streak.
-- **Gear** → opens Settings (no longer a bottom tab).
+- **Invite** → shares a download link with any app; the same card is in Settings.
 
 ## 3. The main tabs
 
@@ -69,9 +69,7 @@ The bottom navigation has 4 tabs:
 | **Home** | Goals, focus areas, recommended/primary workout and quick actions |
 | **Workouts** | Your library: recent, custom and pre-built workouts |
 | **Progress** | Streaks, badges, totals, trend chart, heatmap and muscle distribution |
-| **Supporter** | Optional way to support development (watch ad or donate) |
-
-Settings is no longer a bottom tab; open it via the **gear icon** in the top bar on Home.
+| **Settings** | Profile, preferences, backup, Roadmap and invite card |
 
 **Back button**: from any other tab, the system back button takes you back to **Home**. From Home, press it twice within two seconds to exit — a confirmation message appears after the first press.
 
@@ -142,7 +140,7 @@ For strength exercises you can also record the **weight** and **reps**. This fee
 
 The rating panel stays on screen for the whole rest pause — take your time: your choice stays highlighted with a ✓ and nothing closes automatically.
 
-> **Hands-free Rate (Supporter)** — 🚧 **Coming soon, not in the current release.** When it ships, and while your **Supporter badge is active** (unlocked by watching an ad for 15 days / 30 workouts or donating for 30 days, see Supporter tab), you'll be able to rate without touching the screen: just say **“easy” / “normal” / “hard” / “not done”** (and the 10-language equivalents: `facile/normale/duro` …) and the app confirms with a short voice cue (“Easy, logged!”). Without Supporter the manual **Rate** button is always available; tapping the mic icon shows an upsell to the Supporter tab. The mic will be active **only during a workout** and never leaves the device.
+> **Hands-free Rate** — 🚧 **Coming soon, not in the current release.** When it ships, you'll be able to rate without touching the screen: just say **“easy” / “normal” / “hard” / “not done”** (and the 12-language equivalents: `facile/normale/duro` …) and the app confirms with a short voice cue (“Easy, logged!”). The manual **Rate** button will always remain available. The mic will be active **only during a workout** and never leaves the device.
 
 <p align="center">
   <img src="screenshots/placeholder/voice_coach.png" alt="Placeholder – Voice Coach (screenshot da acquisire)" width="260"/>
@@ -201,7 +199,7 @@ Opening the link (or scanning the QR) shows a preview → **"Add to my library"*
 - **Profile** (from Settings, tap your card): photo, name, weight, height and birth date. Weight display follows the unit you chose (kg/lb).
 - **Progress** tab:
   - **Streak** — consecutive days trained, plus your longest streak (shown as a big gradient card when active).
-  - **Badges** — collection of achievements (first workout, streaks, volume, quality, exploration, milestone, supporter). Tap a badge to see how to unlock it.
+  - **Badges** — collection of achievements (first workout, streaks, volume, quality, exploration, milestone). Tap a badge to see how to unlock it.
   - **Totals** — workouts completed and total minutes.
   - **Muscle distribution** — your most-worked muscles (top 3) over the last 30 days; tap to open the trend screen.
   - **Trend** — chart of your training over time (see below).
@@ -241,14 +239,12 @@ Sessions are browsed in a weekly window you can move back and forth (a few days 
 
 The calendar colors each day on five intensity levels combining how many sessions you completed and how good they felt (average feedback). Switch between **last 7 days** and **current month**, then tap a day to open its sessions.
 
-## 10. Supporter (optional)
+## 10. Roadmap and invite
 
-The **Supporter** tab is a voluntary way to support development:
+Blocktomic is free: no ads, no subscriptions and no donations.
 
-- **Watch an ad** → the supporter badge activates for **15 days or 30 workouts**.
-- **Donate** → the badge activates for **30 days**.
-
-The badge also appears in your badge collection. A gentle weekly reminder is shown only while the badge is inactive; no ads are ever forced.
+- **Roadmap** — open **Settings → Roadmap** to see what shipped recently, what is planned and what is being explored. Items already shipped can be duplicated into "Recently shipped".
+- **Invite a friend** — tap the invite icon on Home or the card in Settings to send a download link with any app.
 
 ## 11. Settings
 
@@ -259,12 +255,15 @@ The badge also appears in your badge collection. A gentle weekly reminder is sho
 | **Units** | Distance (km/mi) and weight (kg/lb) — display only |
 | **Preferred activity** | Your favourite family (Endurance, HIIT, Gym…) or no preference; it drives the workout suggestions on Home |
 | **Start delay** | Countdown before the timer starts (0–15 s) |
-| **Language** | System default or one of 11 languages |
+| **Language** | System default or one of 12 languages |
 | **Theme** | Theme mode (system/light/dark), accent color (9 options; Cyan default, plus Green, Orange, Violet, Fuchsia, Neon Red, Neon Pink, Neon Lime, Neon Blue), screen rotation toggle |
 | **Style** | Visual style (Athletic default, plus Classic, Vibrant, Overdrive) |
 | **Workout** | Fun workout names on/off (catchy titles on cards, on by default) |
 | **Privacy** | "Share anonymous usage data" toggle |
 | **Notifications** | Retention notifications on/off (gentle reminders to train) |
+| **Backup & restore** | Export/import a `.block` file (free) |
+| **Roadmap** | What shipped, what is planned and what is being explored |
+| **Invite a friend** | Share a download link |
 | **About** | About, Legal and Contact Us pages |
 
 <p align="center">
@@ -275,11 +274,11 @@ The badge also appears in your badge collection. A gentle weekly reminder is sho
   <img src="screenshots/guide/language_settings.png" alt="Settings – language, accents, styles, fun names" width="260"/>
 </p>
 
-At the top of Settings you'll also find an **Invite a friend** button (sends a download link with any app) and your **profile card** (photo, name, weight and height — tap to edit, including birth date). At the bottom: **About**, **Legal** and **Contact Us** pages and the app version.
+At the top of Settings you'll find your **profile card** (photo, name, weight and height — tap to edit, including birth date), then **Roadmap**, **Backup & restore** and the **Invite a friend** card. At the bottom: **About**, **Legal** and **Contact Us** pages and the app version.
 
 ## 12. Feedback & ideas
 
-Tap the 💡 icon in the top bar — it's available on many screens, including Settings and the Support tab — to open **Feedback & Ideas**:
+Tap the 💡 icon in the top bar — it's available on many screens, including Settings — to open **Feedback & Ideas**:
 
 - **Vote on future features**: see what's planned — Cloud Backup, Custom Sounds, Pace Targets, Voice Coach, Home Screen Widget, Health App Sync, GPS Route Map, Round Groups — and vote for what matters most.
 - **Suggest your own idea**: write a short proposal (max 500 characters).
@@ -319,8 +318,8 @@ Yes: open the workout's ⋮ menu → Delete.
 **Why did a new workout/activity appear?**
 New pre-built workouts and activities are distributed to the app automatically; a banner tells you when something new is available.
 
-**What is the Supporter badge?**
-A visible way to say thanks (watch an ad or donate) — see the Supporter tab.
+**Where can I see what's coming next?**
+Open **Settings → Roadmap**. It lists what shipped recently, what is planned and what is being explored.
 
 **Why did some interval names change when I switched languages?**
 Default block names (Warm-up, Rest, "Activity 1", sport names) are auto-generated and follow your current app language. Names you typed yourself never change.

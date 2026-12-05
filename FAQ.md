@@ -16,13 +16,13 @@ title: FAQ
 Blocktomic is a Tabata, HIIT, and interval training timer for Android. It works fully offline, requires no account, and supports GPS tracking for running and cycling intervals.
 
 ### Is Blocktomic free?
-Yes. Blocktomic is completely free. There is an optional Supporter program where you can watch a rewarded ad or make a PayPal donation to support development — but all features are available without paying.
+Yes. Blocktomic is completely free: no ads, no subscriptions, no donations. All features are available without paying.
 
 ### Do I need an account?
 No. Blocktomic requires **no account, no registration, no email**. Download and start training.
 
 ### Does Blocktomic work offline?
-Yes. 100% offline. Your data stays on your device. Internet is only needed for optional features: rewarded ads (Supporter badge) and anonymous analytics (if you opt in).
+Yes. 100% offline. Your data stays on your device. Internet is only needed for anonymous analytics (if you opt in) and for optional online workout sharing.
 
 ### Is Blocktomic available on iOS?
 Not yet. Blocktomic is currently Android-only. iOS support is planned for a future release.
@@ -47,15 +47,15 @@ Blocktomic collects **nothing by default**. If you **opt in**, anonymous usage d
 Only these services are used:
 - **Firebase** (Analytics + Crashlytics): only if you opt in, anonymous only.
 - **Cloud Firestore**: stores feature votes/proposals and — when you choose to share a workout online — the anonymous workout payload behind the short link. No personal data is ever included.
-- **AdMob** (rewarded ads): only when you choose to watch an ad for the Supporter badge.
-- **PayPal.Me**: only when you choose to donate (external link).
+
+No advertising or payment services are used.
 
 ### Why does Blocktomic need location permission?
 Only for **GPS distance tracking** during workouts with distance-based intervals (running, cycling). You can decline location permission and enter distance manually instead.
 
 ### Why does Blocktomic need notification permission?
 For two purposes:
-1. **Weekly Supporter reminder**: optional notification every Monday at 10 AM (if your Supporter badge is expired).
+1. **Inactivity reminder**: an optional notification when you have not trained for a few days.
 2. **Foreground service notification**: keeps GPS active when the app is in background during a distance workout.
 
 ---
@@ -121,7 +121,7 @@ Yes. Settings > Start Delay (0 to 15 seconds). This is the countdown before your
 Yes. Settings > Audio (sounds/beeps) and Settings > Vibration. Toggle each on or off.
 
 ### Is there a voice coach or voice commands?
-Yes. The **voice coach** is available in **Settings → Notifications → Voice Coach** (off by default): it announces the activity, numbered sets, rest, warm-up/cool-down and countdowns in 11 languages, with three personas, an avatar in the timer and a speech bubble when audio is muted. **Hands-free voice rating** ("easy" / "normal" / "hard" / "not done") is still planned and not in the current release; for now use the manual **Rate** button.
+Yes. The **voice coach** is available in **Settings → Notifications → Voice Coach** (off by default): it announces the activity, numbered sets, rest, warm-up/cool-down and countdowns in 12 languages, with three personas, an avatar in the timer and a speech bubble when audio is muted. **Hands-free voice rating** ("easy" / "normal" / "hard" / "not done") is still planned and not in the current release; for now use the manual **Rate** button.
 
 ---
 
@@ -153,29 +153,17 @@ Badges are checked automatically after each workout. When you unlock one, an ani
 All progress, history, settings, and profile data are lost. This cannot be undone. Consider this before clearing data.
 
 ### Can I export my history?
-Not yet. This is a planned feature for a future release.
+Yes. Open **Settings → Backup & restore** and export a `.block` file with your workouts, sessions, progress and profile. Import it on the same or another device. The export is free.
 
 ---
 
 ## Support
 
-### What is the Supporter badge?
-A visible badge that shows you support Blocktomic's development. It appears in the Progress tab and on your profile.
-
-### How do I become a Supporter?
-Two ways:
-1. **Watch a rewarded ad** (Supporter for 15 days or 30 workouts).
-2. **Make a PayPal donation** (Supporter for 30 days).
-
-### How long does the Supporter badge last?
-- After watching an ad: **15 days** or **30 workouts**, whichever comes first.
-- After a donation: **30 days** (fixed).
-
-### Can I get a refund for my donation?
-Donations are voluntary support and are non-refundable. If you have a specific issue, contact us at blocktomic@gmail.com.
+### How can I support Blocktomic?
+Blocktomic is free, with no ads and no donations. The best way to support it is to share it with a friend: tap the invite icon on Home or use the card in Settings.
 
 ### Will there be subscriptions?
-There are no current plans for mandatory subscriptions. Optional subscription tiers may be considered in the future to support ongoing development, but the free version will always remain functional.
+There are no current plans for mandatory subscriptions. Optional premium features may be considered in the future, but the current free features will always remain functional.
 
 ---
 

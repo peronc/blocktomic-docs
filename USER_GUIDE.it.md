@@ -58,7 +58,7 @@ Le tue selezioni di obiettivo e focus servono a consigliare i workout e a pre-fi
 Icone nella barra superiore:
 - **Avatar** → apre il Profilo.
 - **Chip streak** (se attivo) → mostra lo streak corrente.
-- **Ingranaggio** → apre le Impostazioni (non più una scheda in basso).
+- **Invita** → condivide un link per provare l'app con qualsiasi app; la stessa card è in Impostazioni.
 
 ## 3. Le schede principali
 
@@ -69,9 +69,7 @@ La barra di navigazione in basso ha 4 schede:
 | **Home** | Obiettivi, focus, workout consigliato/primario e azioni rapide |
 | **Workouts** | La tua libreria: recenti, personalizzati e predefiniti |
 | **Progress** | Streak, badge, totali, grafico andamento, heatmap e distribuzione muscoli |
-| **Supporter** | Supporto opzionale allo sviluppo (guarda ad o donazione) |
-
-Le Impostazioni non sono più una scheda in basso; si aprono tramite l'**icona ingranaggio** in alto a destra nella Home.
+| **Impostazioni** | Profilo, preferenze, backup, Roadmap e card invito |
 
 **Tasto indietro**: da qualsiasi altra scheda, il tasto indietro di sistema riporta alla **Home**. Dalla Home, premilo due volte entro due secondi per uscire — dopo la prima pressione compare un messaggio di conferma.
 
@@ -142,7 +140,7 @@ Per gli esercizi di forza puoi anche registrare il **peso** e le **ripetizioni**
 
 Il pannello di valutazione resta visibile per tutta la pausa — prenditi il tuo tempo: la scelta resta evidenziata con un ✓ e nulla si chiude da solo.
 
-> **Valutazione a mani libere (Supporter)** — 🚧 **In arrivo, non nella release attuale.** Quando sarà disponibile, e mentre il badge **Supporter è attivo** (sbloccato guardando un annuncio per 15 giorni / 30 workout o donando per 30 giorni, vedi scheda Supporter), potrai valutare senza toccare lo schermo: basta dire **“facile” / “normale” / “duro” / “non fatto”** (e gli equivalenti nelle 10 lingue) e l’app confermerà a voce (“Facile registrato!”). Senza Supporter resta sempre il bottone manuale **Valuta**; toccando l’icona mic compare l’invito alla scheda Supporter. Il microfono sarà attivo **solo durante il workout** e non lascerà mai il dispositivo.
+> **Valutazione a mani libere** — 🚧 **In arrivo, non nella release attuale.** Quando sarà disponibile, potrai valutare senza toccare lo schermo: basta dire **“facile” / “normale” / “duro” / “non fatto”** (e gli equivalenti nelle 12 lingue) e l’app confermerà a voce (“Facile registrato!”). Il bottone manuale **Valuta** resterà sempre disponibile. Il microfono sarà attivo **solo durante il workout** e non lascerà mai il dispositivo.
 
 <p align="center">
   <img src="screenshots/placeholder/voice_coach.png" alt="Segnaposto – Coach vocale (screenshot da acquisire)" width="260"/>
@@ -201,7 +199,7 @@ Chi apre il link (o inquadra il QR) vede un'anteprima → **"Add to my library"*
 - **Profilo** (da Impostazioni, tocca la tua card): foto, nome, peso, altezza e data di nascita. Il peso segue l'unità scelta (kg/lb).
 - Scheda **Progress**:
   - **Streak** — giorni consecutivi di allenamento, più il record personale (mostrato come grande card con gradiente quando attivo).
-  - **Badge** — collezione di obiettivi (primo workout, streak, volume, qualità, esplorazione, traguardi, supporter). Tocca un badge per vedere come sbloccarlo.
+  - **Badge** — collezione di obiettivi (primo workout, streak, volume, qualità, esplorazione, traguardi). Tocca un badge per vedere come sbloccarlo.
   - **Totali** — workout completati e minuti totali.
   - **Distribuzione muscoli** — i muscoli che hai allenato di più (top 3) negli ultimi 30 giorni; tocca per aprire la schermata dei trend.
   - **Trend** — grafico dell'allenamento nel tempo (vedi sotto).
@@ -241,14 +239,12 @@ Le sessioni si sfogliano in una finestra settimanale spostabile avanti e indietr
 
 Il calendario colora ogni giorno su cinque livelli di intensità che combinano quante sessioni hai completato e com'erano andate (feedback medio). Alterna le viste **ultimi 7 giorni** e **mese corrente**, poi tocca un giorno per aprirne le sessioni.
 
-## 10. Supporter (opzionale)
+## 10. Roadmap e invito
 
-La scheda **Supporter** è un modo volontario per sostenere lo sviluppo:
+Blocktomic è gratis: niente annunci, niente abbonamenti e niente donazioni.
 
-- **Guarda un annuncio** → il badge supporter si attiva per **15 giorni o 30 workout**.
-- **Fai una donazione** → il badge si attiva per **30 giorni**.
-
-Il badge appare anche nella tua collezione. Un leggero promemoria settimanale viene mostrato solo quando il badge è inattivo; nessun annuncio è mai forzato.
+- **Roadmap** — apri **Impostazioni → Roadmap** per vedere cosa è stato rilasciato di recente, cosa è in programma e cosa è in valutazione. Le voci già rilasciate si possono duplicare in "Fatto di recente".
+- **Invita un amico** — tocca l'icona invito in Home o la card in Impostazioni per inviare un link per provare l'app con qualsiasi app.
 
 ## 11. Impostazioni
 
@@ -259,12 +255,15 @@ Il badge appare anche nella tua collezione. Un leggero promemoria settimanale vi
 | **Units** | Distanza (km/mi) e peso (kg/lb) — solo visualizzazione |
 | **Attività preferita** | La famiglia che preferisci (Endurance, HIIT, Gym…) o nessuna; alimenta i suggerimenti dei workout in Home |
 | **Start delay** | Countdown prima dell'avvio del timer (0–15 s) |
-| **Language** | Lingua di sistema o una delle 11 lingue |
+| **Language** | Lingua di sistema o una delle 12 lingue |
 | **Tema** | Modalità tema (system/light/dark), colore accento (9 opzioni; Ciano di default, più Verde, Arancione, Viola, Fucsia, Rosso, Rosa, Lime e Blu neon), toggle rotazione schermo |
 | **Stile** | Stile visivo (Athletic di default, più Classic, Vibrant, Overdrive) |
 | **Workout** | Nomi divertenti dei workout on/off (titoli spiritosi sulle card, attivi di default) |
 | **Privacy** | Toggle "Condividi dati anonimi di utilizzo" |
 | **Notifiche** | Notifiche di retention on/off (promemoria delicati per allenarti) |
+| **Backup e ripristino** | Esporta/importa un file `.block` (gratis) |
+| **Roadmap** | Cosa è disponibile, in programma e in valutazione |
+| **Invita un amico** | Condividi un link per provare l'app |
 | **Informazioni** | Pagine Informazioni, Legale e Contattaci |
 
 <p align="center">
@@ -275,11 +274,11 @@ Il badge appare anche nella tua collezione. Un leggero promemoria settimanale vi
   <img src="screenshots/guide/it/language_settings.png" alt="Impostazioni – lingua, accent, stili, nomi divertenti" width="260"/>
 </p>
 
-In cima alle Impostazioni trovi anche il pulsante **Invita un amico** (invia un link per provare l'app con qualsiasi app) e la **card del profilo** (foto, nome, peso e altezza — tocca per modificare, inclusa la data di nascita). In fondo: le pagine **Informazioni**, **Legale** e **Contattaci** e la versione dell'app.
+In cima alle Impostazioni trovi la **card del profilo** (foto, nome, peso e altezza — tocca per modificare, inclusa la data di nascita), poi **Roadmap**, **Backup e ripristino** e la card **Invita un amico**. In fondo: le pagine **Informazioni**, **Legale** e **Contattaci** e la versione dell'app.
 
 ## 12. Feedback e idee
 
-Tocca l'icona 💡 nella barra superiore — è presente in molte schermate, incluse Impostazioni e la scheda Supporter — per aprire **Feedback & Ideas**:
+Tocca l'icona 💡 nella barra superiore — è presente in molte schermate, incluse le Impostazioni — per aprire **Feedback & Ideas**:
 
 - **Vota le funzionalità future**: scopri cosa è in programma — Cloud Backup, Suoni personalizzati, Pace Targets, Voice Coach, Widget per la Home, Sync con app Salute, Mappa percorso GPS, Gruppi di round — e vota ciò che ti interessa di più.
 - **Proponi la tua idea**: scrivi una breve proposta (max 500 caratteri).
@@ -319,8 +318,8 @@ Sì: apri il menu ⋮ della card → Delete.
 **Perché è comparso un nuovo workout/attività?**
 Nuovi workout e attività predefiniti vengono distribuiti automaticamente all'app; un banner segnala le novità.
 
-**Cos'è il badge Supporter?**
-Un modo visibile per ringraziarti del supporto (guarda un annuncio o dona) — vedi la scheda Supporter.
+**Dove vedo cosa arriverà?**
+Apri **Impostazioni → Roadmap**: trovi cosa è stato rilasciato di recente, cosa è in programma e cosa è in valutazione.
 
 **Perché alcuni nomi degli intervalli sono cambiati quando ho cambiato lingua?**
 I nomi di default dei blocchi (Riscaldamento, Riposo, "Attività 1", nomi sport) sono generati automaticamente e seguono la lingua corrente dell'app. I nomi che hai digitato tu non cambiano mai.
