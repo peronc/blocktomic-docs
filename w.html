@@ -40,6 +40,8 @@
       font-size: 15px;
     }
     .note { margin-top: 20px; font-size: 12px; color: #6b7280; }
+    .note a { color: #9aa0a6; }
+    #openAppBtn { display: none; margin-bottom: 12px; }
     .spinner {
       width: 28px; height: 28px;
       border: 3px solid #2a2e37;
@@ -58,9 +60,13 @@
     <h1 id="opening">Apertura di Blocktomic…</h1>
     <div id="loading" class="spinner" style="margin-top:24px;"></div>
     <div id="fallback">
-      <p>Se l'app non si è aperta, installa Blocktomic dal Play Store e riprova.</p>
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.ramyralabs.blocktomic"
-         rel="noopener">Scarica Blocktomic</a>
+      <p id="fallbackText">Se l'app non si è aperta, tocca il pulsante qui sotto.</p>
+      <a class="btn" id="openAppBtn" href="#" rel="noopener">Apri Blocktomic</a>
+      <p class="note">
+        Non hai Blocktomic?
+        <a href="https://play.google.com/store/apps/details?id=com.ramyralabs.blocktomic"
+           rel="noopener">Scaricala dal Play Store</a>.
+      </p>
       <p class="note">Timer Tabata/HIIT offline-first, senza account.</p>
     </div>
   </div>
@@ -68,24 +74,62 @@
   <script>
     (function () {
       var params = new URLSearchParams(window.location.search);
+      var ua = navigator.userAgent || '';
+      var isAndroid = /Android/i.test(ua);
+      var storeUrl =
+        'https://play.google.com/store/apps/details?id=com.ramyralabs.blocktomic';
 
-      function invalid() {
-        document.getElementById('opening').textContent = 'Link non valido';
-        document.getElementById('loading').style.display = 'none';
-        document.getElementById('fallback').style.display = 'block';
+      var opening = document.getElementById('opening');
+      var loading = document.getElementById('loading');
+      var fallback = document.getElementById('fallback');
+      var fallbackText = document.getElementById('fallbackText');
+      var openBtn = document.getElementById('openAppBtn');
+
+      function showFallback(message, title) {
+        if (message) fallbackText.textContent = message;
+        if (title) opening.textContent = title;
+        loading.style.display = 'none';
+        fallback.style.display = 'block';
       }
 
-      // Redirect allo scheme custom dell'app. Su Android viene mostrato il
-      // selettore delle app; se Blocktomic è installata, si apre subito.
-      function openApp(payload) {
-        window.location.replace(
-          'blocktomic://import?d=' + encodeURIComponent(payload));
+      function invalid() {
+        openBtn.style.display = 'none';
+        showFallback(
+          'Link non valido o incompleto. Chiedi di nuovo il link.',
+          'Link non valido');
+      }
 
-        // Se l'app non risponde entro 1,5 s, mostra il fallback allo store.
+      // Scheme custom: funziona su iOS e sui browser che lo consentono.
+      // Lo usiamo per il tentativo automatico perché, se viene bloccato,
+      // la pagina resta visibile e può mostrare il pulsante di fallback.
+      function schemeUrl(payload) {
+        return 'blocktomic://import?d=' + encodeURIComponent(payload);
+      }
+
+      // Su Android intent:// permette di forzare l'app del Play Store, così
+      // non compare il selettore se è installata anche una build di sviluppo.
+      function intentUrl(payload) {
+        return 'intent://import?d=' + encodeURIComponent(payload) +
+          '#Intent;scheme=blocktomic;package=com.ramyralabs.blocktomic;' +
+          'S.browser_fallback_url=' + encodeURIComponent(storeUrl) + ';end';
+      }
+
+      function openApp(payload) {
+        var autoUrl = schemeUrl(payload);
+        var buttonUrl = isAndroid ? intentUrl(payload) : autoUrl;
+        openBtn.setAttribute('href', buttonUrl);
+
+        // Tentativo automatico: alcuni browser (Opera, browser in-app) lo
+        // bloccano senza gesto utente: in quel caso la pagina resta qui.
+        window.location.replace(autoUrl);
+
+        // Il tap sul pulsante è un gesto utente, quindi non viene bloccato.
         setTimeout(function () {
-          document.getElementById('loading').style.display = 'none';
-          document.getElementById('fallback').style.display = 'block';
-        }, 1500);
+          showFallback(
+            "Se l'app non si è aperta, tocca il pulsante qui sotto.",
+            'Apri Blocktomic');
+          openBtn.style.display = 'inline-block';
+        }, 1200);
       }
 
       // Formato compatto: l'id identifica un documento Firestore che contiene
