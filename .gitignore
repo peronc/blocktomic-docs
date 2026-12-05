@@ -1,10 +1,10 @@
-# Catture native degli screenshot: solo locali (output processati in play_store/)
+# Local screenshot sources (not published)
 screenshots/play_store/raw/
 
-# Scarti / versioni precedenti degli screenshot: solo locali
+# Archived screenshots (local only)
 screenshots/**/archive/
 
-# Segreti e configurazioni (non devono mai finire nel repo pubblico)
+# Secrets and local configuration
 .env
 *.env
 serviceAccountKey.json
@@ -13,6 +13,6 @@ serviceAccountKey.json
 *.keystore
 key.properties
 
-# Sistema e log
+# OS and logs
 .DS_Store
 *.log

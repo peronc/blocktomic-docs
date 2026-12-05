@@ -20,7 +20,7 @@ The App is **offline-first**: your training data is stored on your device and is
 - your profile (name, photo, weight, height, birth date);
 - settings and preferences.
 
-The only exceptions are the optional analytics described below and content you explicitly choose to share (Section 5).
+The only exceptions are the analytics described below (on by default; you can turn them off) and content you explicitly choose to share (Section 5).
 
 ## 2. GPS location
 
@@ -33,7 +33,7 @@ You can disable GPS at any time; the App also works with manual distance entry.
 Keeping the App free and improving it requires anonymous statistics. For this we rely on our **legitimate interest** in understanding how the App is used and in keeping it stable and secure (GDPR Art. 6(1)(f)). We use:
 
 - **PostHog** (PostHog Inc., EU Cloud) — product analytics: which screens you open, which workouts you start, complete, abandon or rate, which features you use (voice coach, GPS, backup, sharing) and onboarding steps.
-- **Firebase Analytics** (Google) — standard app lifecycle events (first open, sessions) and a limited set of events needed to measure advertising campaigns, such as the first completed workout.
+- **Firebase Analytics** (Google) — standard app lifecycle events (first open, sessions) and a limited set of events used for aggregate product measurement, such as the first completed workout.
 - **Firebase Crashlytics** (Google) — technical crash and error reports, used to diagnose and fix problems.
 
 This data is **pseudonymous**, not fully anonymous: it is associated with a random device identifier generated on your device. It contains no name, email, profile photo, precise location or free-text content. The identifier cannot be used by us to identify you by name.
@@ -75,16 +75,16 @@ This data is pseudonymous and tied only to the random device identifier. With an
 
 When you share a workout while online, the App publishes its structure to Google Cloud Firestore (collection `shared_workouts`) so it can be reached through a short link. Only the workout **structure** is uploaded (blocks, names, durations, distances, repetitions) — never profile data, history or GPS traces. The payload is stored anonymously, with no account and no link to you or your device identifier.
 
-## 6. Advertising
+## 6. Advertising and payments
 
-The App does **not** display advertising and does **not** use advertising identifiers. Earlier versions could show opt-in rewarded ads through Google AdMob; advertising, donations and the Supporter program were removed in version 1.3.1.
+The App does **not** display advertising, does **not** use advertising identifiers and does **not** ask for donations or payments. Earlier versions could show opt-in rewarded ads; advertising and donations were removed in version 1.3.1.
 
 ## 7. Permissions
 
 The App may request the following permissions, used only for the stated purpose:
 
 - **Location**: to track distance during workouts with GPS;
-- **Notifications**: to show the workout foreground notification and the optional weekly support reminder (local only);
+- **Notifications**: to show the workout foreground notification and the optional inactivity reminder (local only);
 - **Camera**: optional, to add a photo to your profile (stored locally).
 
 ## 8. Third-party services
@@ -125,6 +125,8 @@ PostHog data is stored in the EU Cloud. Firebase/Google may process data outside
 We may update this policy from time to time. The updated version will be published at this URL with a new “Last updated” date. If the changes are material, we will inform you in the App and update this policy.
 
 ## 13. Contact
+
+**Data controller:** Blocktomic — contact: **blocktomic@gmail.com**.
 
 If you have questions about this policy or your data, contact: **blocktomic@gmail.com**.
 

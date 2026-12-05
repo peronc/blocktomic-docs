@@ -15,9 +15,9 @@ Blocktomic is an offline-first workout timer and tracker for interval training (
 - creation and management of custom workouts and activities;
 - a workout timer with audio/vibration cues and optional GPS distance tracking;
 - a local history of completed sessions, progress tracking and badges;
-- optional anonymous statistics (only with your consent, see Section 5).
+- anonymous product analytics (on by default, can be turned off in Settings → Privacy) and crash reports.
 
-The App does not require a user account. Your profile and workout data are stored locally on your device
+The App does not require a user account. Your profile and workout data are stored locally on your device.
 
 Developed with passion, willpower, and lots of hopes.
 

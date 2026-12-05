@@ -51,10 +51,6 @@ The **Home** screen is your new entry point. It shows:
 
 Your goal and focus selections are used to recommend workouts and to pre-filter the library.
 
-<p align="center">
-  <img src="screenshots/guide/home_screen.jpg" alt="Home screen with goals, focus and quick actions" width="260"/>
-</p>
-
 Top bar icons:
 - **Avatar** → opens Profile.
 - **Streak chip** (when active) → shows your current streak.
@@ -88,10 +84,6 @@ The **filters** panel lets you narrow the list by:
 - **New** — a switch to show only newly distributed pre-built workouts.
 
 A counter in the filters header shows how many workouts match. Custom workouts are sorted by how often you use them (most used first).
-
-<p align="center">
-  <img src="screenshots/guide/library_filters.png" alt="Library with Recent/Workouts tabs and the filters panel" width="260"/>
-</p>
 
 **Starting a workout**: tap a card. From a workout's preview screen you can also tap the **play button** to start it right away. A 🔥 flame on a card means you used that workout at least 3 times.
 
@@ -139,13 +131,6 @@ After a block you can rate how it felt:
 For strength exercises you can also record the **weight** and **reps**. This feedback feeds your badges and the "Last feedback" shown in previews.
 
 The rating panel stays on screen for the whole rest pause — take your time: your choice stays highlighted with a ✓ and nothing closes automatically.
-
-> **Hands-free Rate** — 🚧 **Coming soon, not in the current release.** When it ships, you'll be able to rate without touching the screen: just say **“easy” / “normal” / “hard” / “not done”** (and the 12-language equivalents: `facile/normale/duro` …) and the app confirms with a short voice cue (“Easy, logged!”). The manual **Rate** button will always remain available. The mic will be active **only during a workout** and never leaves the device.
-
-<p align="center">
-  <img src="screenshots/placeholder/voice_coach.png" alt="Placeholder – Voice Coach (screenshot da acquisire)" width="260"/>
-  <img src="screenshots/placeholder/hands_free_rate.png" alt="Placeholder – Hands-free Rate (screenshot da acquisire)" width="260"/>
-</p>
 
 ## 6. Creating and editing workouts
 
@@ -204,10 +189,6 @@ Opening the link (or scanning the QR) shows a preview → **"Add to my library"*
   - **Muscle distribution** — your most-worked muscles (top 3) over the last 30 days; tap to open the trend screen.
   - **Trend** — chart of your training over time (see below).
   - **Heatmap** — calendar view of your activity; tap a day to see that day's sessions.
-
-<p align="center">
-  <img src="screenshots/guide/progress_muscles.png" alt="Progress with streaks, badges and muscle distribution" width="260"/>
-</p>
 
 ### Trend
 
@@ -283,13 +264,13 @@ Tap the 💡 icon in the top bar — it's available on many screens, including S
 - **Vote on future features**: see what's planned — Cloud Backup, Custom Sounds, Pace Targets, Voice Coach, Home Screen Widget, Health App Sync, GPS Route Map, Round Groups — and vote for what matters most.
 - **Suggest your own idea**: write a short proposal (max 500 characters).
 
-Votes and proposals are stored anonymously on Firebase and require the optional analytics consent; if you haven't given it yet, the app shows a banner linking to Settings → Privacy.
+Votes and proposals are stored anonymously on Firebase and require analytics to be active (on by default; you can turn it off in Settings → Privacy).
 
 ## 13. Privacy & data
 
 - All your workouts, sessions and profile data are stored **only on your device**.
 - GPS is used **only during active workouts**, never saved as routes and never sent anywhere.
-- **Optional** anonymous statistics (usage events + crash reports) are sent to Firebase **only if you give consent** (a dialog appears on first launch; you can change it anytime in Settings → Privacy). No personal data is collected.
+- **Pseudonymous** product analytics (PostHog and Firebase Analytics) is **on by default** and can be turned off anytime in Settings → Privacy. **Crash reports** (Firebase Crashlytics) are always on and contain only technical diagnostics. No personal data is collected.
 - Full policy: [PRIVACY_POLICY.html](PRIVACY_POLICY.html)
 
 ## 14. FAQ

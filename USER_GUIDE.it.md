@@ -51,10 +51,6 @@ La schermata **Home** è il tuo nuovo punto d'ingresso. Mostra:
 
 Le tue selezioni di obiettivo e focus servono a consigliare i workout e a pre-filtrare la libreria.
 
-<p align="center">
-  <img src="screenshots/guide/it/home_screen.jpg" alt="Home con obiettivi, focus e azioni rapide" width="260"/>
-</p>
-
 Icone nella barra superiore:
 - **Avatar** → apre il Profilo.
 - **Chip streak** (se attivo) → mostra lo streak corrente.
@@ -88,10 +84,6 @@ Il pannello **filtri** ti permette di restringere l'elenco per:
 - **Nuovi** — un interruttore per mostrare solo i workout predefiniti appena distribuiti.
 
 Un contatore nell'intestazione dei filtri mostra quanti workout corrispondono. I workout personalizzati sono ordinati per frequenza d'uso (i più usati per primi).
-
-<p align="center">
-  <img src="screenshots/guide/it/library_filters.png" alt="Libreria con tab Recent/Workouts e pannello filtri" width="260"/>
-</p>
 
 **Avvio di un allenamento**: tocca la card. Dalla schermata di anteprima di un workout puoi anche toccare il **pulsante play** per avviarlo subito. La fiammella 🔥 su una card indica che hai usato quel workout almeno 3 volte.
 
@@ -139,13 +131,6 @@ Dopo un blocco puoi valutare com'è andata:
 Per gli esercizi di forza puoi anche registrare il **peso** e le **ripetizioni**. Questo feedback alimenta i badge e l'indicazione "Ultimo feedback" nelle anteprime.
 
 Il pannello di valutazione resta visibile per tutta la pausa — prenditi il tuo tempo: la scelta resta evidenziata con un ✓ e nulla si chiude da solo.
-
-> **Valutazione a mani libere** — 🚧 **In arrivo, non nella release attuale.** Quando sarà disponibile, potrai valutare senza toccare lo schermo: basta dire **“facile” / “normale” / “duro” / “non fatto”** (e gli equivalenti nelle 12 lingue) e l’app confermerà a voce (“Facile registrato!”). Il bottone manuale **Valuta** resterà sempre disponibile. Il microfono sarà attivo **solo durante il workout** e non lascerà mai il dispositivo.
-
-<p align="center">
-  <img src="screenshots/placeholder/voice_coach.png" alt="Segnaposto – Coach vocale (screenshot da acquisire)" width="260"/>
-  <img src="screenshots/placeholder/hands_free_rate.png" alt="Segnaposto – Valutazione a mani libere (screenshot da acquisire)" width="260"/>
-</p>
 
 ## 6. Creare e modificare workout
 
@@ -204,10 +189,6 @@ Chi apre il link (o inquadra il QR) vede un'anteprima → **"Add to my library"*
   - **Distribuzione muscoli** — i muscoli che hai allenato di più (top 3) negli ultimi 30 giorni; tocca per aprire la schermata dei trend.
   - **Trend** — grafico dell'allenamento nel tempo (vedi sotto).
   - **Heatmap** — calendario della tua attività; tocca un giorno per vedere le sessioni di quel giorno.
-
-<p align="center">
-  <img src="screenshots/guide/it/progress_muscles.png" alt="Progress con serie, badge e distribuzione muscoli" width="260"/>
-</p>
 
 ### Trend
 
@@ -283,13 +264,13 @@ Tocca l'icona 💡 nella barra superiore — è presente in molte schermate, inc
 - **Vota le funzionalità future**: scopri cosa è in programma — Cloud Backup, Suoni personalizzati, Pace Targets, Voice Coach, Widget per la Home, Sync con app Salute, Mappa percorso GPS, Gruppi di round — e vota ciò che ti interessa di più.
 - **Proponi la tua idea**: scrivi una breve proposta (max 500 caratteri).
 
-Voti e proposte sono salvati in forma anonima su Firebase e richiedono il consenso facoltativo alle statistiche; se non lo hai ancora dato, l'app mostra un banner che rimanda a Impostazioni → Privacy.
+Voti e proposte sono salvati in forma anonima su Firebase e richiedono le statistiche attive (attive di default; puoi disattivarle in Impostazioni → Privacy).
 
 ## 13. Privacy e dati
 
 - Tutti i tuoi workout, le sessioni e i dati del profilo sono salvati **solo sul tuo dispositivo**.
 - Il GPS è usato **solo durante gli allenamenti attivi**, mai salvato come percorso e mai inviato a nessuno.
-- Statistiche anonime **opzionali** (eventi d'uso + crash report) vengono inviate a Firebase **solo se dai il consenso** (un dialog appare al primo avvio; puoi cambiarlo in qualsiasi momento in Settings → Privacy). Nessun dato personale viene raccolto.
+- Le statistiche di prodotto **pseudonime** (PostHog e Firebase Analytics) sono **attive di default** e puoi disattivarle in qualsiasi momento in Impostazioni → Privacy. I **crash report** (Firebase Crashlytics) sono sempre attivi e contengono solo diagnostica tecnica. Nessun dato personale viene raccolto.
 - Policy completa: [PRIVACY_POLICY.html](PRIVACY_POLICY.html)
 
 ## 14. FAQ

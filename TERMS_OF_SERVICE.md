@@ -6,7 +6,7 @@ title: Terms of Service
 
 # Blocktomic Terms & Conditions
 
-_Last updated: August 23, 2026_
+_Last updated: December 5, 2026_
 
 Welcome to Blocktomic. These Terms & Conditions ("Terms") govern your use of the Blocktomic mobile application ("the App"). By downloading, accessing or using the App, you agree to be bound by these Terms. If you do not agree with any part of these Terms, please do not use the App.
 
@@ -23,7 +23,7 @@ Blocktomic is an offline-first workout timer and tracker for interval training (
 - creation and management of custom workouts and activities;
 - a workout timer with audio/vibration cues and optional GPS distance tracking;
 - a local history of completed sessions, progress tracking and badges;
-- optional anonymous statistics (only with your consent, see Section 6).
+- anonymous product analytics (on by default, can be turned off; see Section 6) and crash reports.
 
 The App does not require a user account. Your profile and workout data are stored locally on your device.
 
@@ -42,13 +42,17 @@ Your workout data, profile and settings are stored locally on your device and ar
 
 The App may use your device's GPS during workouts to track distance. GPS is used **only during a workout** and is **never stored** on our servers. You can disable GPS at any time. Location permission is optional; the App also works with manual distance entry.
 
-## 6. Anonymous Statistics
+## 6. Analytics and Crash Reports
 
-The App may send anonymous statistics to Firebase Analytics and Firebase Crashlytics **only if you give your explicit consent** (Settings → Privacy). This data (usage events, crash reports and anonymous feature votes) is used exclusively to improve the App and contains no personal or identifiable information. You can withdraw your consent at any time.
+The App sends **pseudonymous product analytics** (PostHog and Firebase Analytics) **on by default**. You can turn them off at any time in **Settings → Privacy**. This data is used exclusively to improve the App and contains no name, email, profile photo, precise location or free-text content.
 
-## 7. Advertising
+**Crash reports** (Firebase Crashlytics) are **always on** and are processed on the basis of our legitimate interest in keeping the App stable and secure. They contain only technical diagnostics and are not controlled by the analytics toggle. You can object to crash reporting at any time by writing to **blocktomic@gmail.com**.
 
-The App does not display advertising, does not use advertising identifiers and does not ask for donations. Advertising, donations and the Supporter program were removed in version 1.3.1.
+See the [Privacy Policy](PRIVACY_POLICY.html) for details.
+
+## 7. Advertising and Payments
+
+The App does not display advertising, does not use advertising identifiers and does not ask for donations or payments. Advertising and donations were removed in version 1.3.1.
 
 ## 8. Acceptable Use
 

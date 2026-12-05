@@ -12,10 +12,6 @@ title: Features
 
 ## Progress & Stats
 
-<p align="center">
-  <img src="screenshots/play_store/05_progress_badges.png" alt="Progress Dashboard" title="Progress tracking with badges and heatmap" width="260"/>
-</p>
-
 ### Dashboard
 The Progress tab gives you an overview of your training:
 
@@ -206,28 +202,6 @@ Blocktomic is free: no ads, no subscriptions and no donations.
 
 > Enable it in **Settings → Notifications → Voice Coach** (off by default). During a workout the **coach avatar sits in the top-right**: tap it to pick one of three personas (wry Companion, energetic Coach, firm Sergeant), adjust frequency, preview the voice, or **turn the coach off immediately** with the switch (“Undo” if you tap by mistake). It announces the activity (“Running.”) or the numbered set (“First set: burpees.”), warm-up and cool-down, rest, the last 30/10 seconds and distance thresholds. The audio pack is pre-generated and works **offline**, with no on-device TTS engine. When audio is muted the phrase appears in a **bubble**; at the end of the workout the **coach's face** replaces the trophy while the final line plays. If the voice is off or a clip is unavailable you still get the beeps.
 
-### Hands-free Rate — 🚧 Coming soon
-
-> **Not in the current release.** You'll be able to rate without touching the screen: say **“easy” / “normal” / “hard” / “not done”** (and the 12-language equivalents `facile/normale/duro` …) and the app confirms with a short voice cue (“Easy, logged!”). The manual **Rate** button will always remain available. The mic will be active **only during a workout** and never leaves the device.
-
-<p align="center">
-  <img src="screenshots/placeholder/voice_coach.png" alt="Placeholder – Voice Coach (screenshot da acquisire)" width="260"/>
-  <img src="screenshots/placeholder/hands_free_rate.png" alt="Placeholder – Hands-free Rate (screenshot da acquisire)" width="260"/>
-</p>
-
-### Coming Soon
-
-The Support tab also lists planned features coming to the app (marked with a lock until they ship):
-
-- **Cloud Backup** — back up and restore your data across devices.
-- **Pro Mode** — a premium tier with extra features.
-- **Custom Sounds** — choose your own workout sounds.
-- **Form Coach** — guidance on exercise form.
-- **Voice Coach** — spoken activity names, numbered sets, rest and countdown announcements.
-- **Hands-free Rate** — rate a block by voice during the workout.
-
-> **Already available:** duplicating a pre-built workout with one tap is not "coming soon" — see [WORKOUT_GUIDE.md](WORKOUT_GUIDE.html) for how to duplicate.
-
 ---
 
 ## Goals & Focus
@@ -266,18 +240,13 @@ These never leave your device:
 - GPS tracking data
 - App settings (theme, units, language)
 
-### Optional Data Sharing
+### Analytics and crash reports
 
-You can **opt in** to share anonymous data:
+- **Product analytics** (PostHog and Firebase Analytics) is **on by default**; you can turn it off at any time in **Settings → Privacy**. It is pseudonymous and never includes your name, email, profile photo, precise location or free-text content.
+- **Crash reports** (Firebase Crashlytics) are always on and contain only technical diagnostics. They are not controlled by the analytics toggle.
+- **Session replay** (PostHog) is off by default and requires a separate opt-in.
 
-- **Firebase Analytics**: helps understand which features are used most.
-- **Crashlytics**: sends crash reports to help fix bugs.
-
-Both are **off by default**. You control this:
-- **First launch**: a consent dialog appears.
-- **Anytime**: toggle in Settings > Privacy.
-
-No personal data (name, email, location history) is included in analytics.
+You can object to crash reporting at any time by writing to **blocktomic@gmail.com**.
 
 ### Permissions
 
@@ -290,7 +259,7 @@ No personal data (name, email, location history) is included in analytics.
 
 ## Feedback & Voting
 
-In the **Feedback & Ideas** screen (reachable from the app-bar icon on many screens, including Settings and the Support tab):
+In the **Feedback & Ideas** screen (reachable from the lightbulb icon in the app bar on many screens, including Settings):
 
 - **Vote on future features**: see what's planned and vote for what matters most (e.g. *Pace Targets* — per-block pace goals for running and cycling).
 - **Suggest ideas**: propose new features for the community.

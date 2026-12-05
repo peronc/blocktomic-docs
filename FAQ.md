@@ -22,13 +22,13 @@ Yes. Blocktomic is completely free: no ads, no subscriptions, no donations. All 
 No. Blocktomic requires **no account, no registration, no email**. Download and start training.
 
 ### Does Blocktomic work offline?
-Yes. 100% offline. Your data stays on your device. Internet is only needed for anonymous analytics (if you opt in) and for optional online workout sharing.
+Yes. 100% offline. Your data stays on your device. Internet is only needed for anonymous analytics (on by default, can be turned off in Settings → Privacy) and for optional online workout sharing.
 
 ### Is Blocktomic available on iOS?
 Not yet. Blocktomic is currently Android-only. iOS support is planned for a future release.
 
 ### What languages are supported?
-English, Italian, Spanish, French, German, Portuguese, Brazilian Portuguese, Japanese, Korean, Chinese, and Hindi. The app follows your system language by default, but you can change it in Settings.
+English, Italian, Spanish (Spain and Latin America), French, German, Portuguese (Portugal and Brazil), Japanese, Korean, Chinese, and Hindi. The app follows your system language by default, but you can change it in Settings.
 
 ---
 
@@ -41,11 +41,12 @@ All your workout data, GPS tracks, profile information, and settings are stored 
 **No.** GPS data is used to track distance during workouts and is saved locally. It is never uploaded, shared, or sent to any server.
 
 ### Does Blocktomic collect personal data?
-Blocktomic collects **nothing by default**. If you **opt in**, anonymous usage data and crash reports are sent via Firebase Analytics and Crashlytics. This is off by default and can be toggled in Settings > Privacy.
+Blocktomic does not collect personal data. Pseudonymous product analytics (PostHog and Firebase Analytics) is **on by default** and can be turned off in Settings → Privacy. Crash reports (Firebase Crashlytics) are always on and contain only technical diagnostics: no workout content, profile or free text.
 
 ### Does Blocktomic share data with third parties?
 Only these services are used:
-- **Firebase** (Analytics + Crashlytics): only if you opt in, anonymous only.
+- **PostHog and Firebase Analytics**: pseudonymous product analytics, on by default and opt-out in Settings → Privacy.
+- **Firebase Crashlytics**: technical crash reports, always on.
 - **Cloud Firestore**: stores feature votes/proposals and — when you choose to share a workout online — the anonymous workout payload behind the short link. No personal data is ever included.
 
 No advertising or payment services are used.
@@ -121,7 +122,7 @@ Yes. Settings > Start Delay (0 to 15 seconds). This is the countdown before your
 Yes. Settings > Audio (sounds/beeps) and Settings > Vibration. Toggle each on or off.
 
 ### Is there a voice coach or voice commands?
-Yes. The **voice coach** is available in **Settings → Notifications → Voice Coach** (off by default): it announces the activity, numbered sets, rest, warm-up/cool-down and countdowns in 12 languages, with three personas, an avatar in the timer and a speech bubble when audio is muted. **Hands-free voice rating** ("easy" / "normal" / "hard" / "not done") is still planned and not in the current release; for now use the manual **Rate** button.
+Yes. The **voice coach** is available in **Settings → Notifications → Voice Coach** (off by default): it announces the activity, numbered sets, rest, warm-up/cool-down and countdowns in 12 languages, with three personas, an avatar in the timer and a speech bubble when audio is muted. Use the manual **Rate** button to rate a block.
 
 ---
 
@@ -179,7 +180,7 @@ Updates are distributed through the Google Play Store. Enable auto-updates in th
 Email us at blocktomic@gmail.com with a description of the bug, your device model, and Android version. If possible, include steps to reproduce.
 
 ### How do I suggest a feature?
-Open the Feedback & Ideas screen in the Support tab. Vote on existing ideas or submit a new one. You can also email us.
+Open the Feedback & Ideas screen from the lightbulb icon in the app bar (available on many screens, including Settings). Vote on existing ideas or submit a new one. You can also email us.
 
 ---
 
