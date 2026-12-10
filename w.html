@@ -64,7 +64,7 @@
       <a class="btn" id="openAppBtn" href="#" rel="noopener">Apri Blocktomic</a>
       <p class="note">
         Non hai Blocktomic?
-        <a href="https://play.google.com/store/apps/details?id=com.ramyralabs.blocktomic"
+        <a id="storeLink" href="https://play.google.com/store/apps/details?id=com.ramyralabs.blocktomic"
            rel="noopener">Scaricala dal Play Store</a>.
       </p>
       <p class="note">Timer Tabata/HIIT offline-first, senza account.</p>
@@ -76,14 +76,23 @@
       var params = new URLSearchParams(window.location.search);
       var ua = navigator.userAgent || '';
       var isAndroid = /Android/i.test(ua);
-      var storeUrl =
-        'https://play.google.com/store/apps/details?id=com.ramyralabs.blocktomic';
+      var isIOS = /iPhone|iPad|iPod/i.test(ua);
+      var storeUrl = isIOS
+        ? 'https://apps.apple.com/app/id6840386806'
+        : 'https://play.google.com/store/apps/details?id=com.ramyralabs.blocktomic';
 
       var opening = document.getElementById('opening');
       var loading = document.getElementById('loading');
       var fallback = document.getElementById('fallback');
       var fallbackText = document.getElementById('fallbackText');
       var openBtn = document.getElementById('openAppBtn');
+      var storeLink = document.getElementById('storeLink');
+
+      // Il link di fallback porta allo store giusto per la piattaforma.
+      storeLink.setAttribute('href', storeUrl);
+      storeLink.textContent = isIOS
+        ? "Scaricala dall'App Store"
+        : 'Scaricala dal Play Store';
 
       function showFallback(message, title) {
         if (message) fallbackText.textContent = message;

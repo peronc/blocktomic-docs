@@ -193,11 +193,13 @@ The timer screen is your control center during a workout.
 
 ### Background Behavior
 
-| Scenario | Behavior |
-|---|---|
-| **App goes to background** | Timer, beeps and GPS keep running (foreground service with a persistent notification) |
-| **App comes back to foreground** | You return to the timer screen, still in sync |
-| **Notification (GPS tracking)** | Persistent notification: "Workout in progress" |
+| Scenario | Android | iOS |
+|---|---|---|
+| **App goes to background** | Timer, beeps and GPS keep running (foreground service with a persistent notification) | Timer, beeps and GPS run only while the app is in the foreground with the screen on |
+| **App comes back to foreground** | You return to the timer screen, still in sync | You return to the timer screen, still in sync |
+| **Notification (GPS tracking)** | Persistent notification: "Workout in progress" | Not used |
+
+On both platforms, the screen stays on during a workout (wake lock), so you never miss a cue.
 
 ---
 

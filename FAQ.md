@@ -13,7 +13,7 @@ title: FAQ
 ## General
 
 ### What is Blocktomic?
-Blocktomic is a Tabata, HIIT, and interval training timer for Android. It works fully offline, requires no account, and supports GPS tracking for running and cycling intervals.
+Blocktomic is a Tabata, HIIT, and interval training timer for Android and iOS. It works fully offline, requires no account, and supports GPS tracking for running and cycling intervals.
 
 ### Is Blocktomic free?
 Yes. Blocktomic is completely free: no ads, no subscriptions, no donations. All features are available without paying.
@@ -22,10 +22,10 @@ Yes. Blocktomic is completely free: no ads, no subscriptions, no donations. All 
 No. Blocktomic requires **no account, no registration, no email**. Download and start training.
 
 ### Does Blocktomic work offline?
-Yes. 100% offline. Your data stays on your device. Internet is only needed for anonymous analytics (on by default, can be turned off in Settings → Privacy) and for optional online workout sharing.
+Yes. 100% offline. Your data stays on your device. Internet is only needed for anonymous analytics (opt-in, can be enabled in Settings → Privacy) and for optional online workout sharing.
 
 ### Is Blocktomic available on iOS?
-Not yet. Blocktomic is currently Android-only. iOS support is planned for a future release.
+Yes. Blocktomic is available on the App Store for iPhone (iOS 15 or later) and on Google Play for Android. The same app, the same data model, the same privacy: no account required.
 
 ### What languages are supported?
 English, Italian, Spanish (Spain and Latin America), French, German, Portuguese (Portugal and Brazil), Japanese, Korean, Chinese, and Hindi. The app follows your system language by default, but you can change it in Settings.
@@ -57,7 +57,7 @@ Only for **GPS distance tracking** during workouts with distance-based intervals
 ### Why does Blocktomic need notification permission?
 For two purposes:
 1. **Inactivity reminder**: an optional notification when you have not trained for a few days.
-2. **Foreground service notification**: keeps GPS active when the app is in background during a distance workout.
+2. **Foreground service notification (Android only)**: keeps GPS active when the app is in the background during a distance workout. On iOS this notification is not used.
 
 ---
 
@@ -113,7 +113,7 @@ Yes. During a work block, tap **Skip**: you move on right away, and the partial 
 The session is saved to History with all completed blocks (and any partial work-block data). Your streak and statistics are updated with partial progress.
 
 ### Does the timer work in background?
-Yes. A foreground service keeps the workout running when you switch apps or lock the screen: beeps keep sounding and the notification shows that the session is active. GPS tracking continues as well while the workout runs.
+On **Android**, yes: a foreground service keeps the workout running when you switch apps or lock the screen, with beeps and GPS continuing. On **iOS**, the timer and beeps run while the app is in the foreground with the screen on; iOS does not allow this app to keep running in the background.
 
 ### Can I change the start delay?
 Yes. Settings > Start Delay (0 to 15 seconds). This is the countdown before your workout begins.
@@ -138,7 +138,7 @@ Yes. For distance-based blocks, you can enter distance manually by tapping the d
 GPS is only active during distance-based blocks. It's turned off during rest periods and non-distance blocks. Typical GPS battery usage is similar to other fitness tracking apps.
 
 ### Is GPS used in the background?
-Yes — a persistent notification keeps the GPS service alive so distance is tracked even if you switch apps or lock the screen.
+On **Android**, yes — a persistent notification keeps the GPS service alive so distance is tracked even if you switch apps or lock the screen. On **iOS**, GPS tracking runs while the app is in the foreground with the screen on.
 
 ---
 
@@ -173,11 +173,14 @@ There are no current plans for mandatory subscriptions. Optional premium feature
 ### What is the minimum Android version?
 Blocktomic requires Android 5.0 (API 21) or higher.
 
+### What is the minimum iOS version?
+Blocktomic requires iOS 15 or later, on iPhone.
+
 ### How do I update Blocktomic?
-Updates are distributed through the Google Play Store. Enable auto-updates in the Play Store for seamless upgrades.
+Updates are distributed through the Google Play Store on Android and the App Store on iOS. Enable auto-updates in your store for seamless upgrades.
 
 ### How do I report a bug?
-Email us at blocktomic@gmail.com with a description of the bug, your device model, and Android version. If possible, include steps to reproduce.
+Email us at blocktomic@gmail.com with a description of the bug, your device model and OS version (Android or iOS). If possible, include steps to reproduce.
 
 ### How do I suggest a feature?
 Open the Feedback & Ideas screen from the lightbulb icon in the app bar (available on many screens, including Settings). Vote on existing ideas or submit a new one. You can also email us.
