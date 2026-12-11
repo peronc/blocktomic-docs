@@ -22,7 +22,7 @@ Yes. Blocktomic is completely free: no ads, no subscriptions, no donations. All 
 No. Blocktomic requires **no account, no registration, no email**. Download and start training.
 
 ### Does Blocktomic work offline?
-Yes. 100% offline. Your data stays on your device. Internet is only needed for anonymous analytics (opt-in, can be enabled in Settings → Privacy) and for optional online workout sharing.
+Yes. 100% offline. Your data stays on your device. Internet is only needed for anonymous analytics (you can turn it off in Settings → Privacy) and for optional online workout sharing.
 
 ### Is Blocktomic available on iOS?
 Yes. Blocktomic is available on the App Store for iPhone (iOS 15 or later) and on Google Play for Android. The same app, the same data model, the same privacy: no account required.
