@@ -47,6 +47,7 @@ Blocktomic does not collect personal data. Pseudonymous product analytics (PostH
 Only these services are used:
 - **PostHog and Firebase Analytics**: pseudonymous product analytics, on by default and opt-out in Settings → Privacy.
 - **Firebase Crashlytics**: technical crash reports, always on.
+- **Firebase Cloud Messaging**: optional push notifications about new app versions and new workouts, on by default and opt-out in Settings → Notifications. The token is pseudonymous and is not stored on our servers.
 - **Cloud Firestore**: stores feature votes/proposals and — when you choose to share a workout online — the anonymous workout payload behind the short link. No personal data is ever included.
 
 No advertising or payment services are used.

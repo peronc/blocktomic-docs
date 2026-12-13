@@ -6,7 +6,7 @@ title: Privacy Policy
 
 # Privacy Policy for Blocktomic
 
-**Last updated: December 5, 2026**
+**Last updated: December 13, 2026**
 
 This privacy policy explains how the Blocktomic app ("the App") handles your data.
 
@@ -79,22 +79,28 @@ When you share a workout while online, the App publishes its structure to Google
 
 The App does **not** display advertising, does **not** use advertising identifiers and does **not** ask for donations or payments. Earlier versions could show opt-in rewarded ads; advertising and donations were removed in version 1.3.1.
 
-## 7. Permissions
+## 7. Push notifications
+
+The App can send optional push notifications about **new app versions** and **new workouts**. They are **on by default** and can be turned off at any time in **Settings → Notifications → App updates and new workouts**.
+
+Push notifications are delivered through **Firebase Cloud Messaging** (Google). To deliver them, Firebase assigns the App a pseudonymous device token and the device subscribes to a language-specific topic (for example `updates_it`). We do **not** store the token or the topic subscription on our servers, and we do not link it to your identity. When you turn the switch off, the App unsubscribes from the topics and deletes the token; the device stops receiving these notifications. The operating system may still require you to allow notifications at system level.
+
+## 8. Permissions
 
 The App may request the following permissions, used only for the stated purpose:
 
 - **Location**: to track distance during workouts with GPS;
-- **Notifications**: to show the workout foreground notification and the optional inactivity reminder (local only);
+- **Notifications**: to show the workout foreground notification, the optional inactivity reminder and the optional app/workout updates described in Section 7;
 - **Camera**: optional, to add a photo to your profile (stored locally).
 
-## 8. Third-party services
+## 9. Third-party services
 
 - **PostHog** (PostHog Inc.) — product analytics (opt-out) and optional session replay. EU Cloud. Privacy policy: <https://posthog.com/privacy>.
-- **Firebase** (Google LLC) — Analytics (opt-out), Crashlytics (always on) and Cloud Firestore. Privacy policy: <https://policies.google.com/privacy>.
+- **Firebase** (Google LLC) — Analytics (opt-out), Crashlytics (always on), Cloud Firestore and Cloud Messaging for push notifications. Privacy policy: <https://policies.google.com/privacy>.
 
 We do not sell your personal data.
 
-## 9. Data retention
+## 10. Data retention
 
 - Product analytics events: normally up to 12 months.
 - Session replays: normally up to 30 days.
@@ -103,7 +109,7 @@ We do not sell your personal data.
 
 We may retain aggregated or anonymised statistics for longer.
 
-## 10. Your rights
+## 11. Your rights
 
 Depending on your jurisdiction (including the GDPR and the Brazilian LGPD), you may have the right to:
 
@@ -116,15 +122,15 @@ Depending on your jurisdiction (including the GDPR and the Brazilian LGPD), you 
 
 To exercise these rights, contact us at **blocktomic@gmail.com**. Because the App has no account, we may need your anonymous device identifier or other details to locate the relevant data.
 
-## 11. International transfers
+## 12. International transfers
 
 PostHog data is stored in the EU Cloud. Firebase/Google may process data outside your country, including in the United States, under appropriate safeguards such as Standard Contractual Clauses or the EU-US Data Privacy Framework. Firebase/Google processes data according to its own policy.
 
-## 12. Changes to this policy
+## 13. Changes to this policy
 
 We may update this policy from time to time. The updated version will be published at this URL with a new “Last updated” date. If the changes are material, we will inform you in the App and update this policy.
 
-## 13. Contact
+## 14. Contact
 
 **Data controller:** Blocktomic — contact: **blocktomic@gmail.com**.
 

@@ -244,6 +244,7 @@ These never leave your device:
 
 - **Product analytics** (PostHog and Firebase Analytics) is **on by default**; you can turn it off at any time in **Settings → Privacy**. It is pseudonymous and never includes your name, email, profile photo, precise location or free-text content.
 - **Crash reports** (Firebase Crashlytics) are always on and contain only technical diagnostics. They are not controlled by the analytics toggle.
+- **Push notifications** about new app versions and new workouts are **on by default** and can be turned off in **Settings → Notifications**. They use a pseudonymous Firebase Cloud Messaging token that is not stored on our servers.
 - **Session replay** (PostHog) is off by default and requires a separate opt-in.
 
 You can object to crash reporting at any time by writing to **blocktomic@gmail.com**.
